@@ -25,12 +25,12 @@ Tempel gambar sebagai material tekstur dengan skala nyata: satu gambar = ukuran 
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_texture_v0.1.0.rbz`.
-3. Atau salin manual: `chiisa_texture.rbz` dan folder `chiisa_texture/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_texture.rb` dan folder `chiisa_texture/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_texture.rb        # loader extension
+chiisa_texture.rb           # loader extension
 chiisa_texture/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
